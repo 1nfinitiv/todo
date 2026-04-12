@@ -53,7 +53,7 @@ function updateTask(id, data) {
     throw createHttpError(404, 'Task not found');
   }
 
-  // Business rule: task can be moved to "done" only from "in_progress"
+  // Бизнес правило: задача может быть перемещена в "done" только из статуса "in_progress"
   if (data.status === TASK_STATUS.DONE && task.status !== TASK_STATUS.IN_PROGRESS) {
     throw createHttpError(
       400,
@@ -83,7 +83,7 @@ function deleteTask(id) {
     throw createHttpError(404, 'Task not found');
   }
 
-  // Business rule: task in progress cannot be deleted
+  // Бизнес правило: нельзя удалить задачу со статусом in_progress
   if (tasks[taskIndex].status === TASK_STATUS.IN_PROGRESS) {
     throw createHttpError(400, 'Task with status "in_progress" cannot be deleted');
   }
