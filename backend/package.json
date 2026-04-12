@@ -1,0 +1,22 @@
+﻿{
+  "name": "todo-backend",
+  "version": "1.0.0",
+  "description": "Simple Node.js + Express backend for todo app",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "todo",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
